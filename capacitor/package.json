@@ -1,0 +1,19 @@
+{
+  "name": "kongci-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "背诵挖空工坊 - Capacitor 打包工程",
+  "scripts": {
+    "init:android": "npm install && npx cap add android && npx cap sync android",
+    "open:android": "npx cap open android",
+    "sync": "npx cap sync",
+    "init:ios": "npm install && npx cap add ios && npx cap sync ios",
+    "open:ios": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/ios": "^6.1.2"
+  }
+}

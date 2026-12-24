@@ -1,0 +1,20 @@
+背诵挖空工坊 · 云端打包 APK 工程（Windows 11 免安装版）
+
+【GitHub 云端打包步骤】
+1. 注册并登录 github.com，点右上角 + → New repository
+2. 仓库名填 kongci-apk，选 Public（公开仓库云端构建永久免费），点 Create repository
+3. 在本仓库页面点 "uploading an existing file"，把本文件夹里的全部内容
+   （.github、capacitor、www、kongci-studio.html）拖进去，点 Commit changes
+   注意：.github 是隐藏文件夹，需一并上传，不能漏
+4. 点顶部 Actions 标签 → 左侧 Build APK → 右侧 Run workflow → 再点 Run workflow
+5. 等 3~8 分钟，构建完成后在页面底部 Artifacts 下载 kongci-apk（内含 app-debug.apk）
+6. 把 APK 发到手机安装即可（首次安装需允许「安装未知应用」）
+
+【以后要改应用名/图标】
+在 GitHub 网页修改 capacitor/capacitor.config.json 或图标文件，再点一次 Run workflow。
+其余功能更新只需刷新线上链接，无需重新打包。
+
+【本机打包（可选）】
+安装 Node.js + Android Studio，在 capacitor 目录执行：
+npm install && npx cap sync android && npx cap open android
+然后在 Android Studio 点 Build → Build APK(s)。

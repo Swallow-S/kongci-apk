@@ -1,0 +1,15 @@
+{
+  "appId": "com.workbuddy.kongci",
+  "appName": "背诵挖空工坊",
+  "webDir": "../www",
+  "server": {
+    "androidScheme": "https",
+    "url": "https://ae7f9228865d01121.app.workbuddy.host/?sharecode=2BA7QYGEBL"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#f5f3ee"
+    }
+  }
+}
