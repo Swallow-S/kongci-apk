@@ -23,10 +23,10 @@ jobs:
 
       - name: 构建 Debug APK
         working-directory: capacitor/android
-        env:
-          ANDROID_SDK_ROOT: ${{ env.ANDROID_HOME }}
         run: |
           chmod +x gradlew
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
           ./gradlew assembleDebug --no-daemon
 
       - name: 上传 APK
